@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #8e44ad, #3498db);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+/*     TARJETA PRINCIPAL     */
+
+.card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.30);
+  border: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+
+/*          INPUT            */
+.input {
+  width: 80%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 17px;
+  margin-bottom: 20px;
+
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.3);
+
+  transition: all .3s ease-in-out;
+}
+
+.input:focus {
+  background: rgba(255,255,255,0.25);
+  border-color: #ffeaa7;
+  box-shadow: 0px 0px 12px #ffeaa7;
+}
+
+/*           BOTÓN           */
+.btn {
+  padding: 14px 20px;
+  width: 70%;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #fd79a8, #e84393);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0px 4px 15px rgba(255, 0, 128, 0.4);
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 6px 20px rgba(255, 0, 128, 0.6);
+}
+
+/*   BOTÓN LIMPIAR    */
+.btn-clear {
+  margin-top: 10px;
+  padding: 12px 20px;
+  width: 70%;
+  border-radius: 14px;
+  border: 2px solid #ffffff88;
+  background: rgba(17, 0, 255, 0.427);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn-clear:hover {
+  background: rgba(47, 0, 255, 0.25);
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(255,255,255,0.4);
+}
+
+/*   CONTENEDOR DEL ÁRBOL    */
+.tree-background {
+  margin-top: 30px;
+  padding: 30px;
+  min-width: 60%;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/*         ÁRBOL             */
+.tree {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/*   NODOS   */
+.node-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.node {
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, #8e44ad, #341f97);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  font-size: 20px;
+  font-weight: 700;
+
+  border: 3px solid #a29bfe;
+  box-shadow: 0 4px 18px rgba(108,92,231,0.7);
+
+  text-shadow: 0px 2px 6px rgba(0,0,0,0.5);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.node:hover {
+  transform: scale(1.18);
+  box-shadow: 0 6px 25px rgba(108,92,231,1);
+}
+
+/* Contenedor hijos */
+.children {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
